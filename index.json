@@ -3,8 +3,8 @@
     "name": "todo",
     "description": "a simple todo app",
     "repo": "BrennanSlocum/todo",
-    "version": "1.3_3",
-    "verdate": "December 29, 2026",
-    "checksum": "0da42b68818c180e78eab7ec70e9cebe7919ad39495b5d69dec2d9611858a6ee"
+    "version": "1.3_4",
+    "verdate": "December 31, 2026",
+    "checksum": "7810e4cd8dcd38c17d5f74fd6779f5ccf8c25f054fc79b75acd6ffa546e289a8"
   }
 ]
