@@ -3,9 +3,9 @@
     "name": "plb",
     "description": "a playlist builder",
     "repo": "BrennanSlocum/plb",
-    "version": "1.1_3",
+    "version": "1.1_4",
     "verdate": "January 01, 2027",
-    "checksum": "18b9fb5bbec34bf3e47fef3611ff94e75bd89524d163cb36a6edb97659afd38a"
+    "checksum": "b59bc20f258b73fb2ae48e41cc44d095e4a47bc807ef0f763347b7b244bf2ade"
   },
   {
     "name": "todo",
